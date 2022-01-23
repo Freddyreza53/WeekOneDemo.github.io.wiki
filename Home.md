@@ -1,0 +1,1 @@
+![](https://static.wikia.nocookie.net/p__/images/8/87/Rengoku_Profile.png/revision/latest/top-crop/width/360/height/360?cb=20191113165750&path-prefix=protagonist)
